@@ -5,8 +5,8 @@
 using namespace websockets;
 
 // --- CONFIGURATION ---
-const char* ssid = "SLT-4G_12BED";
-const char* password = "11221122";
+const char* ssid = "XXXXXXXX";
+const char* password = "XXXXXXXX";
 const char* websockets_server = "ws://192.168.1.13:8765"; // Your PC's IP address
 
 const int NUM_SENSORS = 8;
