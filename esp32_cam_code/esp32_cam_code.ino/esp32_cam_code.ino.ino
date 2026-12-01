@@ -36,8 +36,8 @@
 // ===========================
 // Enter your WiFi credentials
 // ===========================
-const char *ssid = "SLT-4G_12BED";
-const char *password = "11221122";
+const char *ssid = "XXXXXXXX";
+const char *password = "XXXXXXXX";
 
 // ===========================
 // Static IP Configuration
