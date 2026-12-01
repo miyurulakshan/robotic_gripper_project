@@ -24,7 +24,6 @@ A servo-driven robotic gripper that **sees** what it is holding and **feels** ho
 - Inference: about 80 ms per frame on a 2-core CPU (MobileNetV2, 224×224 input)
 - Note: the validation images come from the same capture sessions as the training images, so this shows the model works in this setup, not that it generalises to new scenes
 
-<img width="717" height="597" alt="IMG_1837" src="https://github.com/user-attachments/assets/1c2695d4-06ab-4fa2-b08e-de27a6110138" />
 
 **Grip force by object.** Target forces are set per object in `auto_gripper/main_controller.py`:
 
