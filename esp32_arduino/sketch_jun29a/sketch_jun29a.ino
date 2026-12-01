@@ -5,8 +5,8 @@
 using namespace websockets;
 
 // --- IMPORTANT: CHANGE THESE VALUES ---
-const char* ssid = "SLT-4G_12BED";         // Your Wi-Fi network name
-const char* password = "11221122"; // Your Wi-Fi network password
+const char* ssid = "XXXXXXXX";         // Your Wi-Fi network name
+const char* password = "XXXXXXXX"; // Your Wi-Fi network password
 const char* websockets_server = "ws://192.168.1.11:8765"; // Your computer's IP address
 // --- ---
 
